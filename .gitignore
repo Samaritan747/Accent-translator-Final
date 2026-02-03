@@ -1,0 +1,44 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Testing & Coverage Reports
+# Backend test coverage (in backend directory - legacy)
+backend/htmlcov/
+backend/.pytest_cache/
+backend/.coverage
+backend/*.coverage
+backend/coverage.xml
+backend/coverage.json
+backend/.coverage.*
+backend/.cache/
+
+# Backend test coverage (in tests/backend directory)
+tests/backend/htmlcov/
+tests/backend/.pytest_cache/
+tests/backend/.coverage
+tests/backend/*.coverage
+tests/backend/coverage.xml
+tests/backend/coverage.json
+tests/backend/.coverage.*
+
+# Frontend test coverage
+frontend/coverage/
+frontend/.vitest/
+frontend/.vite/
+tests/frontend/coverage/
+tests/frontend/.vitest/
+
+# Test artifacts (general)
+*.log
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+*.cover
+.hypothesis/
+.tox/
